@@ -1,0 +1,28 @@
+#agentrp_settings .agentrp-row { display: flex; flex-direction: column; gap: 4px; margin: 8px 0; }
+#agentrp_settings .agentrp-buttons { flex-direction: row; flex-wrap: wrap; align-items: center; }
+#agentrp_settings .agentrp-hint, #agentrp_settings .agentrp-meta { opacity: 0.75; font-size: 0.9em; display: block; margin: 2px 0 6px; }
+#agentrp_settings .agentrp-history { border: 1px solid var(--SmartThemeBorderColor); border-radius: 6px; padding: 6px; margin: 4px 0; max-height: 220px; overflow-y: auto; }
+#agentrp_settings .agentrp-hrow { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 2px 0; }
+#agentrp_theater_settings .agentrp-row { display: flex; flex-direction: column; gap: 4px; margin: 8px 0; }
+#agentrp_theater_settings .agentrp-buttons { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+#agentrp_theater_settings .agentrp-hint { opacity: 0.75; font-size: 0.9em; display: block; }
+.agentrp-th-list { display: flex; flex-direction: column; gap: 4px; }
+.agentrp-th-item { display: grid; grid-template-columns: auto 1fr auto auto; grid-template-rows: auto auto; column-gap: 6px; align-items: center; padding: 4px 6px; border: 1px solid var(--SmartThemeBorderColor); border-radius: 6px; }
+.agentrp-th-item.other { opacity: 0.55; }
+.agentrp-th-item input { grid-row: span 2; }
+.agentrp-th-item .agentrp-th-name { font-weight: 600; }
+.agentrp-th-item small { grid-column: 2; grid-row: 2; opacity: 0.75; }
+.agentrp-th-item [data-act="edit"] { grid-column: 3; grid-row: span 2; }
+.agentrp-th-item [data-act="del"] { grid-column: 4; grid-row: span 2; }
+.agentrp-th-editor { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; padding: 6px; border: 1px dashed var(--SmartThemeBorderColor); border-radius: 6px; }
+.agentrp-th-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.agentrp-theater-badge { font-size: 0.85em; opacity: 0.8; margin-top: 4px; }
+.agentrp-theater-menu { position: fixed; z-index: 10000; min-width: 220px; max-height: 60vh; overflow-y: auto; background: var(--SmartThemeBlurTintColor); backdrop-filter: blur(var(--SmartThemeBlurStrength)); border: 1px solid var(--SmartThemeBorderColor); border-radius: 8px; box-shadow: 0 4px 16px var(--SmartThemeShadowColor); padding: 4px; }
+.agentrp-theater-menu .list-group-item { padding: 6px 10px; cursor: pointer; border-radius: 6px; }
+.agentrp-theater-menu .list-group-item:hover { background: var(--white30a); }
+
+/* ====== 状态栏槽位（SillyTavern / Luker 上由 AgentRP 自己创建；dshRP 页面自带同名样式） ====== */
+.dshrp-status-slot { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 4px 10px; font-size: calc(var(--mainFontSize, 15px) * 0.85); color: var(--SmartThemeBodyColor); background: color-mix(in srgb, var(--SmartThemeBlurTintColor) 85%, transparent); border-bottom: 1px solid var(--SmartThemeBorderColor); }
+.dshrp-status-slot:empty { display: none; }
+#agentrp-slot-bottom, #dshrp-status-bottom { border-bottom: none; border-top: 1px solid var(--SmartThemeBorderColor); }
+.dshrp-status-slot > .dshrp-chip { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; border-radius: 999px; background: color-mix(in srgb, var(--SmartThemeQuoteColor) 14%, transparent); border: 1px solid color-mix(in srgb, var(--SmartThemeQuoteColor) 35%, transparent); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

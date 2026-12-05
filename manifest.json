@@ -1,0 +1,15 @@
+{
+    "display_name": "AgentRP",
+    "loading_order": 20,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "lead / dshRP",
+    "version": "1.0.0",
+    "homePage": "",
+    "auto_update": true,
+    "hooks": {
+        "activate": "init"
+    }
+}
